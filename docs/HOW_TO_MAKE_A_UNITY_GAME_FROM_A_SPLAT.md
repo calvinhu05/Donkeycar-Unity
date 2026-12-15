@@ -53,6 +53,7 @@ sharpness, exposure) and `calibration.json` (factory calibration). Depth is what
 
 Tips:
 - Drive 5-10 laps, and use different lanes if the track has them. The splat is only sharp near where the camera went.
+- In the current day and night splats, 3 laps were driven on the yellow line and 2 laps on each lane and then the same thing in the opposite direction.
 - Drive slowly with steady light. Daytime gives far better results than night (night ISO noise blurs the floor).
 - A ROS 2 bag also works (see `tracks/dataset1_night/scripts/extract_frames.py`).
 
