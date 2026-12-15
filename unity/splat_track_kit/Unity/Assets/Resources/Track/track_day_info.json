@@ -1,0 +1,28 @@
+{
+ "name": "track_day",
+ "pathName": "track_day_path",
+ "worldScale": 8.0,
+ "startPos": [
+  -71.01174666826549,
+  0.0,
+  -6.576476024728399
+ ],
+ "startYawDeg": -27.086855073791714,
+ "groundCenter": [
+  -1.078033882316653,
+  0.0,
+  3.1495883281765398
+ ],
+ "groundSize": [
+  636.0404005895034,
+  1.0,
+  522.678884228767
+ ],
+ "camHeightM": 0.2762854684257815,
+ "camHeightUnity": 2.210283747406252,
+ "camPitchDownDeg": 2.5609828191979522,
+ "captureVFovDeg": 79.97189168535267,
+ "captureHFovDeg": 106.61177829518411,
+ "lapLengthM": 44.0,
+ "lapLengthUnity": 352.0
+}

@@ -1,0 +1,5 @@
+# big binaries live in the GitHub release, not in git
+*.ply
+*.zip
+__pycache__/
+*.pyc
