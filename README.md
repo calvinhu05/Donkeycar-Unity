@@ -35,13 +35,11 @@ xattr -cr DonkeycarSim_SplatTracks.app                     # remove the "downloa
 chmod +x DonkeycarSim_SplatTracks.app/Contents/MacOS/*     # make sure the program is marked runnable
 ```
 If macOS still says the app "is damaged", also run `codesign --force --deep -s - DonkeycarSim_SplatTracks.app`.
-Any Apple silicon Mac should be fine (16 GB memory recommended). The Mac build was made on Windows and has not been
-tested on a Mac yet.
 
 ## Drive with DonkeyCar
 
 1. Copy `unity/splat_track_kit/donkey/donkey_track2.py` into your `mycar/` folder.
-2. Append `unity/splat_track_kit/donkey/myconfig_sim_additions.py` to `mycar/myconfig.py`.
+2. Copy everything in `myconfig_sim_additions.py` and paste it at the very end of your car's `myconfig.py`.
 3. In `myconfig.py` set:
    ```python
    DONKEY_SIM_PATH = r"C:\path\to\DonkeycarSim_SplatTracks\donkey_sim.exe"   # Mac: .../DonkeycarSim_SplatTracks.app/Contents/MacOS/donkey_sim
